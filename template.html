@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Space Brief: the sources behind every video</title>
+<meta name="description" content="True, little-known space stories. Every fact in a Space Brief video, linked to its source, and every picture to where it came from.">
+<meta name="theme-color" content="#05060a">
+<meta property="og:title" content="Space Brief: the sources behind every video">
+<meta property="og:description" content="Every fact in a Space Brief video, linked to its source.">
+<meta property="og:type" content="website">
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/carina-1400.webp" as="image" imagesrcset="assets/img/carina-800.webp 800w, assets/img/carina-1400.webp 1400w, assets/img/carina-2400.webp 2400w" imagesizes="100vw">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#files">Skip to the files</a>
+
+<header class="nav" role="banner">
+  <a class="nav__brand" href="#top" aria-label="Space Brief, back to top">Space Brief</a>
+  <nav aria-label="Sections">
+    <ul class="nav__list" role="list">
+      <li><a href="#files">Files</a></li>
+      <li><a href="#method">Method</a></li>
+      <li><a href="#follow">Follow</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-t">
+    <div class="hero__media" aria-hidden="true">
+      <img class="hero__img" src="assets/img/carina-1400.webp" srcset="assets/img/carina-800.webp 800w, assets/img/carina-1400.webp 1400w, assets/img/carina-2400.webp 2400w" sizes="100vw" width="1400" height="938" alt="" fetchpriority="high" decoding="async">
+    </div>
+    <div class="hero__veil" aria-hidden="true"></div>
+    <div class="hero__in">
+      <p class="hero__kick mono" data-intro>The archive behind the videos</p>
+      <h1 class="hero__t" id="hero-t" data-split>Sixty seconds on screen. <em>Every word on the record.</em></h1>
+      <p class="hero__lede" data-intro>True, little-known space stories. Here is the evidence for each one: every fact linked to its source, every picture to where it came from.</p>
+      <div class="hero__cta" data-intro>
+        <a class="btn btn--solid" href="{{LATEST}}">Sources for the latest video</a>
+        <a class="btn btn--line" href="#files">All files <span aria-hidden="true">&darr;</span></a>
+      </div>
+    </div>
+    <p class="hero__credit mono" data-intro>Image: Nancy Grace Roman Space Telescope, first images. NASA, STScI.</p>
+  </section>
+
+  <section class="files" id="files" aria-labelledby="files-t">
+    <div class="sec-head">
+      <p class="sec-head__k mono">Index</p>
+      <h2 class="sec-head__t" id="files-t" data-split>The files</h2>
+      <p class="sec-head__s mono">{{N_FILES}} videos &middot; {{N_LINKS}} links, each opened before posting</p>
+    </div>
+    <ol class="files__list" role="list">{{INDEX}}</ol>
+    <div class="peek" aria-hidden="true"><img class="peek__img" alt="" src="assets/img/carina-800.webp"></div>
+  </section>
+
+  <section class="dossiers" aria-label="Sources for each video">{{DOSSIERS}}
+  </section>
+
+  <section class="method" id="method" aria-labelledby="method-t">
+    <div class="sec-head">
+      <p class="sec-head__k mono">Method</p>
+      <h2 class="sec-head__t" id="method-t" data-split>How a story earns its sixty seconds</h2>
+    </div>
+    <ol class="rules" role="list">
+      <li class="rule" data-reveal-text>
+        <span class="rule__n mono">01</span>
+        <h3 class="rule__t">Every spoken fact has a source.</h3>
+        <p class="rule__p">Before a script is written, each claim is matched to a source and its exact words. The numbers in a post's caption are the numbers in the list for that video here.</p>
+      </li>
+      <li class="rule" data-reveal-text>
+        <span class="rule__n mono">02</span>
+        <h3 class="rule__t">Real pictures first.</h3>
+        <p class="rule__p">Most of every video is real footage from NASA, ESA and other archives. When a shot comes from another day or another mission, the post says so, and so does this page.</p>
+      </li>
+      <li class="rule" data-reveal-text>
+        <span class="rule__n mono">03</span>
+        <h3 class="rule__t">Wrong? Tell us.</h3>
+        <p class="rule__p">If a source says something different from the video, comment on the post. A correction is better than a wrong fact.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="fol" id="follow" aria-labelledby="follow-t">
+    <div class="sec-head">
+      <p class="sec-head__k mono">Follow</p>
+      <h2 class="sec-head__t" id="follow-t" data-split>The next story is already in orbit.</h2>
+    </div>
+    <ul class="fol__list" role="list">{{FOLLOW}}</ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__brand">Space Brief</p>
+  <p class="foot__p">This page sets no cookies, runs no analytics and collects no data. Fonts, pictures and scripts are served from this site; links open the original sources.</p>
+  <p class="foot__p mono">Pictures: NASA, STScI. Type: Instrument Serif, Inter, JetBrains Mono (SIL Open Font License). Motion: GSAP, Lenis.</p>
+</footer>
+
+<script src="assets/js/gsap.min.js"></script>
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<script src="assets/js/lenis.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

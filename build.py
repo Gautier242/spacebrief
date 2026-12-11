@@ -1,0 +1,215 @@
+#!/usr/bin/env python3
+"""Generate index.html from the episode data below.
+
+To add a video: add one dict at the top of EPISODES (newest first), put its
+picture in assets/img as <name>-1400.webp and <name>-800.webp, run
+`python3 build.py`, then `python3 check_links.py`.
+"""
+from html import escape
+from pathlib import Path
+from urllib.parse import urlparse
+
+FOLLOW = [
+    ("Instagram", "https://www.instagram.com/spacebrief/"),
+    ("TikTok", "https://www.tiktok.com/@spacebrief"),
+    ("YouTube", "https://www.youtube.com/@spacebrief"),
+    ("Facebook", "https://www.facebook.com/profile.php?id=61585935239602"),
+]
+
+EPISODES = [
+    {
+        "id": "nancy-roman",
+        "date": "December 2026",
+        "topic": "People of NASA",
+        "title": "Who is NASA's Roman telescope named after?",
+        "lede": "Nancy Grace Roman, NASA's first chief of astronomy, fought for a telescope above the "
+                "atmosphere. They called her the mother of Hubble. In 2026 a new telescope carries her name.",
+        "img": "nancy-1966", "w": 1200, "h": 1499,
+        "alt": "Nancy Grace Roman in 1966, smiling, holding a model of an orbiting telescope.",
+        "img_credit": "Nancy Grace Roman with a telescope model, 1966. NASA.",
+        "sources": [
+            ("NASA interview with Nancy Grace Roman", "https://youtu.be/m5fC3FIUngk"),
+            ("VOA interview with Nancy Grace Roman", "https://youtu.be/57QBrFS969o"),
+            ("NASA biography: Nancy Grace Roman", "https://science.nasa.gov/people/nancy-roman/"),
+            ("NASA: Dr. Nancy Grace Roman, astronomer", "https://www.nasa.gov/image-article/dr-nancy-grace-roman-astronomer/"),
+            ("NASA History: Hubble", "https://www.nasa.gov/history/hubble/"),
+            ("NASA, 2020: telescope named for “mother of Hubble” Nancy Grace Roman",
+             "https://www.nasa.gov/news-release/nasa-telescope-named-for-mother-of-hubble-nancy-grace-roman/"),
+            ("NASA: Roman Space Telescope launch", "https://science.nasa.gov/mission/roman-space-telescope/roman-launch/"),
+            ("NASA, 2026: first images from the Nancy Grace Roman Space Telescope",
+             "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"),
+        ],
+        "images": [
+            ("Photos of Nancy Grace Roman (NASA gallery)", "https://science.nasa.gov/gallery/nancy-grace-roman/"),
+            ("Roman's Orion zoom (NASA)", "https://youtu.be/aYxpuFz5bWs"),
+            ("Roman's Carina zoom (NASA)", "https://youtu.be/AZxEJipSV1A"),
+            ("Roman's Milky Way zoom (NASA)", "https://youtu.be/ese7PJWNRSg"),
+        ],
+        "note": "Credits: NASA, NASA Goddard, STScI, Caltech/IPAC, NASA/John Kraus. Cinema: Mixkit. Capitol: VideoVault. "
+                "The Capitol and cinema shots are modern, not from 1975; photos of her come from different years; "
+                "some Hubble shots are from a 1990s NASA film.",
+    },
+    {
+        "id": "roman-carina",
+        "date": "December 2026",
+        "topic": "Roman Space Telescope",
+        "title": "Zoom into Roman's Carina Nebula",
+        "lede": "One of the Roman Space Telescope's first pictures, explored with a slow camera move "
+                "through the real image.",
+        "img": "carina", "w": 1400, "h": 938,
+        "alt": "Glowing clouds of gas and dust with thousands of stars, from the Roman Space Telescope's first images.",
+        "img_credit": "Roman Space Telescope first images. NASA, STScI.",
+        "sources": [
+            ("NASA: Roman's first images", "https://science.nasa.gov/mission/roman-space-telescope/first-images/"),
+            ("STScI: Roman first images", "https://www.stsci.edu/roman/news-and-events/roman-first-images"),
+            ("STScI: Carina Nebula Complex", "https://www.stsci.edu/contents/media/images/01M8PNH1R695ME1QFH6XFKF164"),
+            ("NASA: zoom into the full Carina image yourself", "https://science.nasa.gov/asset/roman/carina-nebula-complex/"),
+        ],
+        "images": [],
+        "note": "Picture: NASA, STScI (Roman Space Telescope). Camera moves are our edit.",
+    },
+    {
+        "id": "roman-first-pictures",
+        "date": "December 2026",
+        "topic": "Roman Space Telescope",
+        "title": "Roman's first pictures",
+        "lede": "The new telescope's first look at the sky, side by side with Hubble's sharpest view of the "
+                "Orion Nebula.",
+        "img": "orion", "w": 1400, "h": 1446,
+        "alt": "The Orion Nebula in infrared: a bright blue core wrapped in orange and violet clouds.",
+        "img_credit": "Orion Nebula, Roman Space Telescope first images. NASA, STScI.",
+        "sources": [
+            ("NASA, 2026: first images from the Nancy Grace Roman Space Telescope",
+             "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"),
+            ("NASA Science: Roman's first images", "https://science.nasa.gov/mission/roman-space-telescope/first-images/"),
+            ("ESA/Hubble, 2006: Hubble's sharpest view of the Orion Nebula", "https://esahubble.org/images/heic0601a/"),
+        ],
+        "images": [],
+        "note": "Images and videos: NASA, STScI, Caltech/IPAC. Hubble image: NASA, ESA, M. Robberto (STScI/ESA) and "
+                "the Hubble Orion Treasury Project Team (CC BY 4.0), cropped.",
+    },
+    {
+        "id": "thanksgiving",
+        "date": "November 2026",
+        "topic": "Life in orbit",
+        "title": "Thanksgiving in space",
+        "lede": "From Skylab in 1973 to the space station today: how crews have shared a holiday meal in orbit.",
+        "img": "skylab", "w": 1280, "h": 1264,
+        "alt": "The Skylab space station above a blanket of white clouds, the curve of Earth below.",
+        "img_credit": "Skylab in orbit, 1974, photographed by the departing Skylab 4 crew. NASA.",
+        "sources": [
+            ("NASA History: Thanksgiving celebrations in space", "https://www.nasa.gov/history/thanksgiving-celebrations-in-space/"),
+            ("NASA History: 20 years of Thanksgiving on the space station",
+             "https://www.nasa.gov/history/space-station-20th-thanksgiving-celebrations-in-space/"),
+            ("NASA: 2026 Thanksgiving message from the ISS", "https://youtu.be/TQUqnOtUC_M"),
+        ],
+        "images": [
+            ("2026 Thanksgiving message (NASA)",
+             "https://images.nasa.gov/details/jsc2026m000959_2026_Thanksgiving_Message_from_the_International_Space_Station_261123"),
+            ("Expedition 72 message (NASA)",
+             "https://images.nasa.gov/details/jsc2024m000186_Expedition_72_Deliver_Thanksgiving_Message_241125"),
+            ("Skylab photo SL4-143-4707 (NASA)", "https://images.nasa.gov/details/sl4-143-4707"),
+            ("Earth views: NASA Gateway to Astronaut Photography", "https://eol.jsc.nasa.gov/"),
+        ],
+        "note": "",
+    },
+]
+
+
+def host(url):
+    h = urlparse(url).netloc.lower()
+    return h[4:] if h.startswith("www.") else h
+
+
+def link_list(items, numbered):
+    tag = "ol" if numbered else "ul"
+    rows = []
+    for i, (label, url) in enumerate(items, 1):
+        num = f'<span class="ref__n" aria-hidden="true">{i:02d}</span>' if numbered else \
+              '<span class="ref__n" aria-hidden="true">○</span>'
+        rows.append(
+            f'<li class="ref"><a class="ref__a" href="{escape(url)}" rel="noopener noreferrer">'
+            f'{num}<span class="ref__t">{escape(label)}</span>'
+            f'<span class="ref__h">{escape(host(url))}</span>'
+            f'<span class="ref__go" aria-hidden="true">↗</span></a></li>')
+    return f'<{tag} class="refs" role="list">' + "".join(rows) + f"</{tag}>"
+
+
+def img_tag(e, sizes, eager=False, cls=""):
+    small = 800 if e["img"] in ("carina", "orion") else 700
+    src_big = f'assets/img/{e["img"]}-{e["w"]}.webp'
+    src_small = f'assets/img/{e["img"]}-{small}.webp'
+    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    return (f'<img class="{cls}" src="{src_big}" srcset="{src_small} {small}w, {src_big} {e["w"]}w" sizes="{sizes}" '
+            f'width="{e["w"]}" height="{e["h"]}" alt="{escape(e["alt"])}" decoding="async" {load}>')
+
+
+def index_rows():
+    out = []
+    for n, e in enumerate(EPISODES, 1):
+        count = len(e["sources"])
+        out.append(
+            f'<li class="file"><a class="file__a" href="#{e["id"]}" data-preview="assets/img/{e["img"]}-'
+            f'{800 if e["img"] in ("carina", "orion") else 700}.webp">'
+            f'<span class="file__n mono">{n:02d}</span>'
+            f'<span class="file__t">{escape(e["title"])}</span>'
+            f'<span class="file__m mono">{escape(e["topic"])}</span>'
+            f'<span class="file__d mono">{escape(e["date"])}</span>'
+            f'<span class="file__c mono">{count} source{"s" if count != 1 else ""}</span></a></li>')
+    return "".join(out)
+
+
+def dossiers():
+    out = []
+    for n, e in enumerate(EPISODES, 1):
+        images = ""
+        if e["images"]:
+            images = f'<h4 class="dos__k mono">Pictures and film</h4>{link_list(e["images"], False)}'
+        note = f'<p class="dos__note">{escape(e["note"])}</p>' if e["note"] else ""
+        out.append(f'''
+<article class="dos" id="{e["id"]}" aria-labelledby="{e["id"]}-t">
+  <figure class="dos__fig" data-reveal>
+    <div class="dos__frame">{img_tag(e, "(min-width: 960px) 42vw, 100vw", cls="dos__img")}</div>
+    <figcaption class="dos__cap mono">{escape(e["img_credit"])}</figcaption>
+  </figure>
+  <div class="dos__body">
+    <p class="dos__meta mono"><span>File {n:02d}</span><span>{escape(e["topic"])}</span><span>{escape(e["date"])}</span></p>
+    <h3 class="dos__t" id="{e["id"]}-t" data-split>{escape(e["title"])}</h3>
+    <p class="dos__lede">{escape(e["lede"])}</p>
+    <h4 class="dos__k mono">Sources, as numbered in the post</h4>
+    {link_list(e["sources"], True)}
+    {images}
+    {note}
+    <a class="dos__top mono" href="#files">Back to all files <span aria-hidden="true">↑</span></a>
+  </div>
+</article>''')
+    return "".join(out)
+
+
+def follow_links():
+    return "".join(
+        f'<li><a class="fol__a" href="{escape(u)}" rel="noopener noreferrer"><span class="fol__t">{escape(n)}</span>'
+        f'<span class="fol__h mono">{escape(host(u))}</span><span class="fol__go" aria-hidden="true">↗</span></a></li>'
+        for n, u in FOLLOW)
+
+
+def total_sources():
+    return len({u for e in EPISODES for _, u in e["sources"] + e["images"]})
+
+
+def main():
+    tpl = Path(__file__).with_name("template.html").read_text()
+    hero = EPISODES[0]
+    html = (tpl.replace("{{INDEX}}", index_rows())
+               .replace("{{DOSSIERS}}", dossiers())
+               .replace("{{FOLLOW}}", follow_links())
+               .replace("{{N_FILES}}", str(len(EPISODES)))
+               .replace("{{N_LINKS}}", str(total_sources()))
+               .replace("{{LATEST}}", f'#{hero["id"]}'))
+    assert "{{" not in html, "unfilled placeholder"
+    Path(__file__).with_name("index.html").write_text(html)
+    print(f"index.html written: {len(EPISODES)} files, {total_sources()} links, {len(html)} bytes")
+
+
+if __name__ == "__main__":
+    main()
