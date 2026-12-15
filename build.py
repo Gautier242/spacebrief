@@ -18,6 +18,32 @@ FOLLOW = [
 
 EPISODES = [
     {
+        "id": "roman-lmc-galaxy",
+        "date": "December 2026",
+        "topic": "Roman Space Telescope",
+        "title": "Two galaxies hiding in Roman's Large Magellanic Cloud",
+        "lede": "One of the first pictures from NASA's Nancy Grace Roman Space Telescope shows the Large Magellanic "
+                "Cloud, a small galaxy next to ours. Zoom far enough and two smudges are not stars: they are other "
+                "galaxies, ESO 56-104 and LEDA 3696977, seen right through the Cloud. On the way: the nebulae N119 "
+                "and N127A and the star cluster NGC 1916.",
+        "img": "lmc-galaxy", "w": 1400, "h": 938,
+        "alt": "Two fuzzy background galaxies, a spiral and a round one, among thousands of stars of the Large Magellanic Cloud.",
+        "img_credit": "Background galaxies ESO 56-104 and LEDA 3696977 in the Large Magellanic Cloud. NASA, STScI, Caltech/IPAC (Roman).",
+        "sources": [
+            ("NASA: Roman captures oddball stars blinking in the Large Magellanic Cloud (names ESO 56-104 and LEDA 3696977)",
+             "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/"),
+            ("NASA: Roman's first images", "https://science.nasa.gov/mission/roman-space-telescope/first-images/"),
+            ("NASA: Who is Nancy Grace Roman?", "https://science.nasa.gov/mission/roman-space-telescope/who-is-nancy-grace-roman/"),
+        ],
+        "images": [
+            ("Large Magellanic Cloud, full-resolution picture and zoomable viewer (NASA)",
+             "https://science.nasa.gov/mission/roman-space-telescope/first-images/"),
+        ],
+        "note": "Credits: NASA, STScI, Caltech/IPAC. The motion is a camera zoom and turn across one still picture; "
+                "the last seconds are enlarged 1.8x past the file's own pixels. Music: Silent Hymns, Patrick Jordan "
+                "Patrikios (YouTube Audio Library).",
+    },
+    {
         "id": "nancy-roman",
         "date": "December 2026",
         "topic": "People of NASA",
