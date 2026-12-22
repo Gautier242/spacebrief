@@ -18,6 +18,32 @@ FOLLOW = [
 
 EPISODES = [
     {
+        "id": "starship-flight-16",
+        "date": "December 2026",
+        "topic": "Starship",
+        "title": "Starship Flight 16: up to orbit, back to the tower",
+        "lede": "On 21 December 2026, Starship Flight 16 left Starbase, Texas. About six and a half minutes later "
+                "its giant booster was back at the tower, caught in mid-air by its mechanical arms. The ship flew on "
+                "to orbit and released 24 Starlink satellites, before heading for its own catch attempt.",
+        "img": "flight16-catch", "w": 1080, "h": 1350,
+        "alt": "The Super Heavy booster coming down beside the launch tower at Starbase, engines firing.",
+        "img_credit": "Booster catch, Starship Flight 16, 21 December 2026. SpaceX webcast.",
+        "sources": [
+            ("Spaceflight Now: live coverage of Starship Flight 16",
+             "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"),
+            ("Starlust: Starship Flight 16 live updates",
+             "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k/"),
+        ],
+        "images": [
+            ("Everyday Astronaut: Flight 16 live stream", "https://www.youtube.com/watch?v=fMIxeBzASrA"),
+            ("SpaceX webcast: liftoff", "https://www.youtube.com/watch?v=nW4kg4eOnpk"),
+            ("SpaceX webcast: booster catch", "https://www.youtube.com/watch?v=SEpm1x74IaE"),
+            ("SpaceX webcast: on-board views", "https://www.youtube.com/watch?v=FWfDMTTlVpw"),
+        ],
+        "note": "Credits: SpaceX, Everyday Astronaut. All pictures are from Flight 16, from cameras on the ship, on the "
+                "booster and on the ground; some shots are slowed down or sped up. Music: Outro, M83.",
+    },
+    {
         "id": "voyager-golden-record",
         "date": "December 2026",
         "topic": "Voyager",
