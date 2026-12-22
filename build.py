@@ -18,6 +18,37 @@ FOLLOW = [
 
 EPISODES = [
     {
+        "id": "voyager-golden-record",
+        "date": "December 2026",
+        "topic": "Voyager",
+        "title": "5 secrets hidden on the Voyager Golden Record",
+        "lede": "In 1977 a golden record left Earth on each Voyager probe. Its cover has no words, only drawings: "
+                "a user manual. The needle travels with it, the speed is written in binary in a unit built on hydrogen, "
+                "some of the sound is pictures, and a spot of uranium tells how long it has been flying.",
+        "img": "voyager-record", "w": 1200, "h": 1200,
+        "alt": "The gold-plated cover of the Voyager Golden Record, engraved with diagrams.",
+        "img_credit": "Cover of the Voyager Golden Record. NASA/JPL-Caltech.",
+        "sources": [
+            ("NASA: The Golden Record cover", "https://science.nasa.gov/mission/voyager/golden-record-cover/"),
+            ("NASA: Golden Record contents", "https://science.nasa.gov/mission/voyager/golden-record-contents/"),
+            ("NASA Webb: Spectroscopy 101 (hydrogen, the most abundant element)",
+             "https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-how-absorption-and-emission-spectra-work/"),
+            ("Britannica: Phonograph", "https://www.britannica.com/technology/phonograph"),
+            ("Boing Boing: How to decode the images on the Voyager Golden Record (Ron Barry)",
+             "https://boingboing.net/2017/09/05/how-to-decode-the-images-on-th.html"),
+            ("NASA JPL Horizons: Voyager 1 distance from Earth", "https://ssd.jpl.nasa.gov/horizons/app.html"),
+        ],
+        "images": [
+            ("The making of the Voyager Golden Record (NASA gallery)",
+             "https://science.nasa.gov/gallery/the-making-of-the-voyager-golden-record/"),
+            ("Voyager animation (NASA SVS 15120)", "https://svs.gsfc.nasa.gov/15120/"),
+            ("Where the record sits on Voyager (NASA)",
+             "https://science.nasa.gov/wp-content/uploads/2024/03/voyager-record-location.jpeg"),
+        ],
+        "note": "Credits: NASA/JPL-Caltech, NASA SVS. The spacecraft shots are NASA animations; the turning disk is our own "
+                "3D render textured with NASA's photo of the cover.",
+    },
+    {
         "id": "roman-lmc-galaxy",
         "date": "December 2026",
         "topic": "Roman Space Telescope",
