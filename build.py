@@ -18,6 +18,46 @@ FOLLOW = [
 
 EPISODES = [
     {
+        "id": "closest-full-moon-2026",
+        "date": "December 2026",
+        "topic": "The Moon",
+        "title": "The closest full Moon since 2018",
+        "lede": "The full Moon of 23 December 2026 is the closest since 2018, about 356,740 km from Earth. It is exactly "
+                "full at 01:28 UTC on 24 December: still the evening of the 23rd in the Americas, 2:28 in the morning in "
+                "Paris. The video then goes closer, with the pictures the four Artemis II astronauts brought back from "
+                "their flight around the Moon in April 2026.",
+        "img": "supermoon-soyuz", "w": 1080, "h": 1350,
+        "alt": "An orange full Moon crossed by thin clouds, beside a Soyuz rocket on its launch pad at dusk.",
+        "img_credit": "Full Moon beside a Soyuz rocket, Kazakhstan, 14 November 2016. NASA/Bill Ingalls.",
+        "sources": [
+            ("The Watchers: December's supermoon will be the closest full Moon since 2018",
+             "https://watchers.news/epicenter/decembers-supermoon-will-be-the-closest-full-moon-since-2018-but-the-difference-from-a-regular-full-moon-is-subtle/"),
+            ("NASA: Artemis II crew beams official Moon flyby photos to Earth",
+             "https://www.nasa.gov/news-release/nasas-artemis-ii-crew-beams-official-moon-flyby-photos-to-earth"),
+            ("CBS News: Artemis II photos of the Earth, the Moon and the eclipse",
+             "https://www.cbsnews.com/news/artemis-ii-earthset-moon-eclipse-photos/"),
+        ],
+        "images": [
+            ("Full Moon behind the Artemis II rocket, 1 February 2026 (NASA)",
+             "https://images.nasa.gov/details/Artemis%20II%20at%20the%20pad%20Full%20Snow%20Moon%2002012026%20horizontal%20stablized"),
+            ("The same night, closer (NASA)",
+             "https://images.nasa.gov/details/Artemis%20II%20at%20the%20pad%20Full%20Snow%20Moon%2002012026%20vertical%20stablized"),
+            ("Full Moon over Washington, 3 December 2017 (NASA/Bill Ingalls)", "https://images.nasa.gov/details/NHQ201712030002"),
+            ("Super Blue Moon on the horizon, 19 August 2024 (NASA)",
+             "https://images.nasa.gov/details/MAF_20240819_SuperBlueMoon01"),
+            ("Full Moon behind a Soyuz rocket, Kazakhstan, 14 November 2016 (NASA/Bill Ingalls)",
+             "https://images.nasa.gov/details/nhq201611140001"),
+            ("Moon, Earth and eclipse, Artemis II crew (NASA, edit by VideoFromSpace)",
+             "https://www.youtube.com/watch?v=q0h24qbVyNA"),
+            ("Sunrise from the International Space Station (NASA)", "https://images.nasa.gov/details/iss072e030246"),
+        ],
+        "note": "Credits: NASA, NASA/Bill Ingalls, Artemis II crew, VideoFromSpace. None of the pictures shows the Moon of "
+                "23 December 2026. The opening is a montage: a crew photo of the Moon, turned around, over a real sunrise "
+                "photographed from the International Space Station. The dark sky around the eclipse was extended to fit the "
+                "vertical format, and the two rocket films are sped up. Music: No Time for Caution, Hans Zimmer (Instagram, "
+                "Facebook, TikTok); Silent Hymns, Patrick Jordan Patrikios (YouTube).",
+    },
+    {
         "id": "starship-flight-16",
         "date": "December 2026",
         "topic": "Starship",
