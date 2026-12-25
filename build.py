@@ -18,6 +18,41 @@ FOLLOW = [
 
 EPISODES = [
     {
+        "id": "webb-5-years",
+        "date": "December 2026",
+        "topic": "James Webb Space Telescope",
+        "title": "Webb, five years after its Christmas launch",
+        "lede": "On Christmas morning 2021, an Ariane 5 lifted off from Kourou, French Guiana, carrying the James Webb "
+                "Space Telescope. In July 2022 it sent its first full-colour images, including the Cosmic Cliffs and the "
+                "Southern Ring Nebula. Then came the Pillars of Creation in October 2022 and the Sombrero galaxy in "
+                "November 2024. Five years after launch, it is still looking.",
+        "img": "webb-pillars", "w": 1080, "h": 1350,
+        "alt": "Tall golden-brown columns of gas and dust against a deep blue sky crowded with stars.",
+        "img_credit": "The Pillars of Creation seen by Webb's near-infrared camera, October 2022. NASA, ESA, CSA, STScI.",
+        "sources": [
+            ("NASA: Webb telescope launches to see first galaxies, distant worlds",
+             "https://science.nasa.gov/missions/webb/nasas-webb-telescope-launches-to-see-first-galaxies-distant-worlds/"),
+            ("NASA: Webb's first images", "https://science.nasa.gov/mission/webb/webbs-first-images/"),
+            ("ESA/Webb: Webb reveals Cosmic Cliffs, glittering landscape of star birth",
+             "https://esawebb.org/news/weic2205/"),
+            ("NASA: Webb takes star-filled portrait of Pillars of Creation",
+             "https://science.nasa.gov/missions/webb/nasas-webb-takes-star-filled-portrait-of-pillars-of-creation/"),
+            ("ESA/Webb: Sombrero Galaxy dazzles in new Webb image", "https://esawebb.org/news/weic2427/"),
+        ],
+        "images": [
+            ("Launch of Webb on Ariane 5, 25 December 2021 (Arianespace / NASA, via SciNews)",
+             "https://www.youtube.com/watch?v=ViXoWdbF-Ys"),
+            ("Cosmic Cliffs (NASA, ESA, CSA, STScI; camera move by VideoFromSpace)",
+             "https://www.youtube.com/watch?v=5BHVo6cY8mg"),
+            ("Southern Ring Nebula (NASA, ESA, CSA, STScI; camera move by VideoFromSpace)",
+             "https://www.youtube.com/watch?v=yF__bm4QsUQ"),
+            ("Pillars of Creation, pan (ESA/Webb)", "https://www.youtube.com/watch?v=5T5JhTLunTQ"),
+            ("Sombrero galaxy, pan (ESA/Webb, CC BY 4.0)", "https://www.youtube.com/watch?v=QafTyZz9lw0"),
+        ],
+        "note": "Credits: Arianespace, NASA, ESA, CSA, STScI, ESA/Webb, SciNews, VideoFromSpace. The pans and zooms are "
+                "camera moves across still Webb images. Music: Time, Hans Zimmer.",
+    },
+    {
         "id": "closest-full-moon-2026",
         "date": "December 2026",
         "topic": "The Moon",
