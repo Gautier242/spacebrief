@@ -50,7 +50,7 @@ EPISODES = [
             ("Sombrero galaxy, pan (ESA/Webb, CC BY 4.0)", "https://www.youtube.com/watch?v=QafTyZz9lw0"),
         ],
         "note": "Credits: Arianespace, NASA, ESA, CSA, STScI, ESA/Webb, SciNews, VideoFromSpace. The pans and zooms are "
-                "camera moves across still Webb images. Music: Time, Hans Zimmer.",
+                "camera moves across still Webb images. Music: Time, Hans Zimmer; on Facebook: hicixama, Freesound (CC0), https://freesound.org/s/518933/.",
     },
     {
         "id": "closest-full-moon-2026",
