@@ -18,6 +18,57 @@ FOLLOW = [
 
 EPISODES = [
     {
+        "id": "titan-huygens",
+        "date": "December 2026",
+        "topic": "Titan",
+        "title": "Titan, the farthest landing ever made",
+        "lede": "Titan, a moon of Saturn, is the only place besides Earth known to have liquids on its surface: rain, "
+                "rivers and lakes, of methane and ethane. At the end of December 2004, Cassini let go of the European "
+                "probe Huygens. After 20 days asleep, a timer woke it up; it fell for 2 hours and 27 minutes, touched "
+                "down on something like loose, wet sand at -180 °C, and kept sending data for more than an hour.",
+        "img": "titan-saturn", "w": 1080, "h": 1350,
+        "alt": "Titan, an orange hazy globe with dark patches, in front of Saturn and its rings.",
+        "img_credit": "Titan in front of Saturn: our own 3D, from Cassini's infrared map (NASA/JPL-Caltech/Space Science "
+                      "Institute). Saturn: Solar System Scope, CC BY 4.0.",
+        "sources": [
+            ("NASA: Titan (rain, rivers, lakes and seas)", "https://science.nasa.gov/saturn/moons/titan/"),
+            ("ESA: Huygens probe separation", "https://sci.esa.int/web/cassini-huygens/-/34956-huygens-probe-separation"),
+            ("ESA: Huygens begins its final journey (20 days asleep, the timer, a signal of 1 h 08)",
+             "https://www.esa.int/Newsroom/Press_Releases/Huygens_begins_its_final_journey_into_the_unknown"),
+            ("ESA: The Huygens probe lands on Titan (nobody knew the terrain)",
+             "https://sci.esa.int/web/education/-/45751-the-huygens-probe-lands-on-titan"),
+            ("NASA: Huygens probe (the descent, the most distant landing)",
+             "https://science.nasa.gov/mission/cassini/spacecraft/huygens-probe/"),
+            ("ESA: Highlights of the Huygens mission (loose wet sand, ice pebbles)",
+             "https://www.esa.int/articles/about-us/directorates/science/highlights-of-esa-s-huygens-mission"),
+            ("DLR: Huygens on Titan (minus 180 degrees Celsius)",
+             "https://www.dlr.de/en/images/2011/1/on-14-january-2005-the-huygens-atmospheric-capsule-landed-on-saturn-s-moon-titan_295"),
+            ("NASA: 10 years since the Titan landing (more than an hour of data)",
+             "https://www.nasa.gov/missions/cassini/nasa-and-esa-celebrate-10-years-since-titan-landing/"),
+        ],
+        "images": [
+            ("The ground of Titan, colour added (ESA/NASA/JPL/University of Arizona)",
+             "https://photojournal.jpl.nasa.gov/catalog/PIA07232"),
+            ("River channels seen during the descent (ESA/NASA/JPL/University of Arizona)",
+             "https://photojournal.jpl.nasa.gov/catalog/PIA08113"),
+            ("Huygens leaving Cassini (NASA/JPL/Space Science Institute)",
+             "https://photojournal.jpl.nasa.gov/catalog/PIA06998"),
+            ("Titan in infrared, false colour (NASA/JPL-Caltech)", "https://images.nasa.gov/details/PIA21923"),
+            ("Titan surface map used for our 3D (NASA/JPL-Caltech/Space Science Institute)",
+             "https://images.nasa.gov/details/PIA22770"),
+            ("Cassini and Huygens 3D model (NASA/Brian E. Kumanchik)",
+             "https://science.nasa.gov/3d-resources/cassini-huygens-a/"),
+            ("Saturn and ring textures (Solar System Scope, CC BY 4.0)", "https://www.solarsystemscope.com/textures/"),
+            ("Titan touchdown, animation (NASA/JPL-Caltech)", "https://science.nasa.gov/resource/titan-touchdown/"),
+            ("View from Huygens, film rebuilt from its pictures and data (NASA/JPL/ESA/University of Arizona)",
+             "https://www.youtube.com/watch?v=9L471ct7YDo"),
+        ],
+        "note": "Titan rising, Titan with Saturn and the release of the probe are our own 3D pictures: the orange haze is "
+                "added over an infrared map, and the distances at the release are shortened. The Earth horizon of the opening comes from "
+                "a NASA photo taken on the International Space Station. The NASA/JPL animation is slowed down. Voice: AI "
+                "version of the author's own voice. Music: Silent Hymns, Patrick Jordan Patrikios.",
+    },
+    {
         "id": "webb-5-years",
         "date": "December 2026",
         "topic": "James Webb Space Telescope",
