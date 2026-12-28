@@ -17,6 +17,44 @@ FOLLOW = [
 ]
 
 EPISODES = [
+    {
+        "id": "engineout",
+        "date": "December 2026",
+        "topic": "Starship",
+        "title": "Caught with an engine that never lit",
+        "lede": "On 21 December 2026 SpaceX caught Starship's giant booster back at its tower. On the way down, one of "
+                "its three centre engines did not light: 12 of the 13 lit, then 5, then 2 for the last seconds, instead "
+                "of 13, 5 and 3. An off-centre push turns a rocket, and this one was coming down right beside a tower.",
+        "img": "engineout", "w": 1080, "h": 1350,
+        "alt": "The base of the Super Heavy booster, its landing flame lighting up the smoke around it.",
+        "img_credit": "Starship Flight 16 booster landing burn, 21 December 2026. Everyday Astronaut.",
+        "sources": [
+            ("SpaceX: Starship Flight 16", "https://www.spacex.com/launches/starship-flight-16"),
+            ("Ars Technica: after Flight 16 (the engine that did not light)",
+             "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"),
+            ("SpaceX webcast: booster catch (engines lit)", "https://www.youtube.com/watch?v=SEpm1x74IaE"),
+            ("SpaceX: Starship Flight 14 (the normal 13, 5 and 3)", "https://www.spacex.com/launches/starship-flight-14"),
+            ("NASA Glenn: the four forces on a rocket",
+             "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-rocket-forces/"),
+            ("Universe Today: a catch passed up for safety",
+             "https://www.universetoday.com/articles/spacex-launches-starship-but-passes-up-booster-catch-for-safetys-sake"),
+            ("SpaceX: Starship Flight 10 (centre engine switched off on purpose, over the sea)",
+             "https://www.spacex.com/launches/starship-flight-10"),
+            ("US National Academy of Engineering: Lars Blackmore on precision landing",
+             "https://www.naefrontiers.org/55374/Paper"),
+        ],
+        "images": [
+            ("Everyday Astronaut: Flight 16 live stream", "https://www.youtube.com/watch?v=fMIxeBzASrA"),
+            ("SpaceX webcast: liftoff and booster catch", "https://www.youtube.com/watch?v=SEpm1x74IaE"),
+            ("SpaceX: the catch in 4K", "https://x.com/SpaceX/status/2135491927021932996"),
+            ("SpaceX: Flight 10 film (over-the-sea shots)", "https://youtu.be/rcd_SQZDlnk"),
+        ],
+        "note": "Over-the-sea shots are Flight 10 (August 2025). Engine diagrams are ours; the point where the push acts "
+                "is our own estimate. The National Academy of Engineering paper is by SpaceX's landing engineer, about an "
+                "earlier rocket: SpaceX has not said whether this engine pattern was computed live or prepared. Voice: AI "
+                "version of the author's own voice. Music: Mountains, Hans Zimmer (Instagram); Cornfield Chase, Hans Zimmer "
+                "(TikTok); Aztec Empire, Jimena Contreras (YouTube and Facebook).",
+    },
     {'id': 'bennu', 'date': 'December 2026', 'topic': 'Bennu', 'title': 'We touched asteroid Bennu (part 1)', 'lede': 'Bennu is an asteroid that might one day hit Earth: NASA put the chance in 2182 at about 1 in 2,700. In 2020 a NASA spacecraft went to collect a piece of it, a first for the agency. Its arm sank far deeper than expected. The sample landed in the Utah desert in 2023, and it took until January 2024 to get the box fully open.', 'img': 'bennu-global', 'w': 1280, 'h': 720, 'alt': 'The asteroid Bennu, a grey, rocky, diamond-shaped body against black space.', 'img_credit': 'Bennu: NASA/Goddard/University of Arizona.', 'sources': [('NASA JPL: the chance of an impact in 2182', 'https://www.jpl.nasa.gov/news/nasa-spacecraft-provides-insight-into-asteroid-bennus-future-orbit/'), ('NASA: the spacecraft touches Bennu (a first for the agency)', 'https://www.nasa.gov/news-release/nasas-osiris-rex-spacecraft-successfully-touches-asteroid/'), ('NASA: a surface like a ball pit', 'https://www.nasa.gov/missions/surprise-again-asteroid-bennu-reveals-its-surface-is-like-a-plastic-ball-pit/'), ('NASA mission blog: the landing and the 121.6 grams', 'https://science.nasa.gov/blogs/osiris-rex/'), ('NASA: the two stuck fasteners', 'https://science.nasa.gov/blogs/osiris-rex/2024/01/11/nasas-osiris-rex-team-clears-hurdle-to-access-remaining-bennu-sample/')], 'images': [('Touchdown, real camera (NASA/Goddard/University of Arizona)', 'https://images.nasa.gov/details/GSFC_20201021_M13745_TAG'), ('Control room, 20 October 2020 (NASA)', 'https://images.nasa.gov/details/GSFC_20201020_M13741_OSIRIS_TaG'), ('Sample lab (NASA/Johnson)', 'https://images.nasa.gov/details/OSIRIS-REx%20Asteroid%20Sample%20Curation'), ('Orbits of Bennu, visualization (NASA)', 'https://svs.gsfc.nasa.gov/14179/'), ('Touch-and-go, animation (NASA)', 'https://svs.gsfc.nasa.gov/4862/'), ('Bennu, visualization (NASA)', 'https://svs.gsfc.nasa.gov/4921/'), ('Farewell to Bennu, animation (NASA)', 'https://science.nasa.gov/svs/osiris-rex-farewell-to-bennu-animation/'), ('Sample site candidates (NASA)', 'https://science.nasa.gov/svs/osiris-rex-asteroid-bennu-sample-site-finalists/'), ('Mission film (YouTube)', 'https://www.youtube.com/watch?v=D95QeTK9bEc'), ('The crater, flyover (NASA)', 'https://images.nasa.gov/details/GSFC_20210415_M13837_Flyover'), ('The capsule in Utah (NASA)', 'https://images.nasa.gov/details/NHQ202309240006'), ('The grains (NASA/Johnson)', 'https://images.nasa.gov/details/jsc2024m000060_OSIRIS-REx_Asteroid_Sample_Pour-MP4'), ('Ball pit, stock footage (Pexels)', 'https://www.pexels.com/video/a-young-man-playing-in-a-ball-pit-12405916/')], 'note': "The opening sunrise is our own composite: Bennu was never seen like this in front of Earth, and it turns 3 times faster than in NASA's film. Orbits and outside views of the spacecraft are NASA animations. The ball pit is stock footage, for comparison. The radio beeps are recreated. Voice: AI version of the author's own voice. Music: No Time for Caution, Hans Zimmer (Instagram); Arrival to Earth, Steve Jablonsky (TikTok); Aztec Empire, Jimena Contreras (YouTube); Cinematic Journey, Global Genius (Facebook)."},
     {
         "id": "titan-huygens",
