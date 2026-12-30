@@ -18,6 +18,38 @@ FOLLOW = [
 
 EPISODES = [
     {
+        "id": "milky-way-core",
+        "date": "December 2026",
+        "topic": "Milky Way",
+        "title": "300 million stars, and something you can't see",
+        "lede": "NASA's Roman telescope caught over 300 million stars at the heart of our galaxy in less than a day. In the "
+                "middle hides a black hole as heavy as four million suns, given away by S301, the fastest star known in "
+                "our galaxy: about 25,000 km per second at its closest pass.",
+        "img": "milkyway-core", "w": 1080, "h": 1350,
+        "alt": "A dense golden field of stars and dark dust near the center of the Milky Way.",
+        "img_credit": "Heart of the Milky Way: NASA, STScI, Caltech/IPAC.",
+        "sources": [
+            ("NASA: Roman reveals the Milky Way's heart (300 million stars, less than a day, the black hole)",
+             "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"),
+            ("ESO: S301, the fastest star known in our galaxy (speed, 8.7-year lap, lost companion)",
+             "https://www.eso.org/public/news/eso2612/"),
+        ],
+        "images": [
+            ("Film of Roman's picture (NASA, STScI, Caltech/IPAC; image processing: Alyssa Pagan, Joseph DePasquale, "
+             "Robert Hurt, Dario Fadda, Maxime Rizzo; video: Scott Wiessinger)", "https://youtu.be/ese7PJWNRSg"),
+            ("Orbit of S301, animation (ESO/GRAVITY collaboration/L. Calçada, CC BY 4.0)",
+             "https://www.eso.org/public/videos/eso2612b/"),
+            ("Black hole and the two stars, animation (ESO/L. Calçada, M. Kornmesser, CC BY 4.0)",
+             "https://www.eso.org/public/videos/eso2612e/"),
+            ("Sunrise from the space station, in the opening (NASA)", "https://images.nasa.gov/details/iss072e030246"),
+        ],
+        "note": "The opening is our own composite: Roman's picture placed on a globe, not a real planet. S301's orbit is an "
+                "animation built from real observations. The black hole and the two stars are animations, cropped and "
+                "slowed by us. Counting one star per second for about 9.5 years is our own calculation. The radio beeps "
+                "are recreated. Voice: AI version of the author's own voice. Music: First Step, Hans Zimmer (Instagram); "
+                "Outro, M83 (TikTok); Silent Hymns, Patrick Jordan Patrikios (YouTube and Facebook).",
+    },
+    {
         "id": "bennu-ingredients",
         "date": "December 2026",
         "topic": "Bennu",
