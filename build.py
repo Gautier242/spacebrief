@@ -18,6 +18,49 @@ FOLLOW = [
 
 EPISODES = [
     {
+        "id": "bennu-ingredients",
+        "date": "December 2026",
+        "topic": "Bennu",
+        "title": "What was inside the asteroid dust (Bennu, part 2)",
+        "lede": "NASA brought home dust from asteroid Bennu. There was no life in it, but a mix of life's ingredients: "
+                "every piece needed to build RNA, 14 of the 20 amino acids life uses to make proteins, glucose, an "
+                "ancient gum, and 11 minerals left by salty water that dried up on the older, bigger world Bennu came from.",
+        "img": "bennu-vial", "w": 1080, "h": 1350,
+        "alt": "A glass vial holding dark grains from asteroid Bennu.",
+        "img_credit": "Vial of Bennu sample: NASA/Goddard.",
+        "sources": [
+            ("NASA: a mix of life's ingredients (amino acids, 11 minerals, no life found)",
+             "https://www.nasa.gov/news-release/nasas-asteroid-bennu-sample-reveals-mix-of-lifes-ingredients/"),
+            ("NIH: what RNA does in your cells",
+             "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/ribonucleic-acid-fact-sheet"),
+            ("NASA: sugars, gum and stardust (ribose, glucose, no DNA sugar)",
+             "https://www.nasa.gov/missions/osiris-rex/sugars-gum-stardust-found-in-nasas-asteroid-bennu-samples/"),
+            ("NASA Earth Observatory: a network of dried lakes",
+             "https://science.nasa.gov/earth/earth-observatory/a-network-of-dried-lakes-153877/"),
+        ],
+        "images": [
+            ("Organic molecules film, animations (NASA/Goddard)", "https://svs.gsfc.nasa.gov/14774/"),
+            ("Lab and microscope film, colorized salt (NASA/Goddard, Smithsonian Institution, University of Arizona)",
+             "https://svs.gsfc.nasa.gov/14772/"),
+            ("Glucose graphic (NASA/Goddard)", "https://svs.gsfc.nasa.gov/14932/"),
+            ("The grains (NASA/Johnson)",
+             "https://images.nasa.gov/details/jsc2024m000060_OSIRIS-REx_Asteroid_Sample_Pour-MP4"),
+            ("Vial of Bennu (NASA/Goddard)", "https://images.nasa.gov/details/Bennu_Sample2"),
+            ("Particle on a needle (NASA/University of California, Berkeley)",
+             "https://www.nasa.gov/missions/osiris-rex/sugars-gum-stardust-found-in-nasas-asteroid-bennu-samples/"),
+            ("What RNA is made of, for our diagram (NIH)",
+             "https://www.genome.gov/genetics-glossary/RNA-Ribonucleic-Acid"),
+            ("Sunrise from the space station, in the opening (NASA)", "https://images.nasa.gov/details/iss072e030246"),
+            ("Bennu turning, in the opening (NASA/Goddard/University of Arizona)",
+             "https://science.nasa.gov/svs/osiris-rex-asteroid-bennu-sample-site-finalists/"),
+        ],
+        "note": "The opening sunrise is our own composite: Bennu was never seen like this in front of Earth. Planets, "
+                "molecules and collisions are animations, and the RNA diagram is ours. The particle on a needle is from "
+                "Bennu, but NASA does not say it is the gum. The radio beeps are recreated. Voice: AI version of the "
+                "author's own voice. Music: Cornfield Chase, Hans Zimmer (Instagram); Extraordinary Moment, Chilløut & D'Michel Leb (TikTok); Silent Hymns, Patrick Jordan "
+                "Patrikios (YouTube and Facebook).",
+    },
+    {
         "id": "engineout",
         "date": "December 2026",
         "topic": "Starship",
