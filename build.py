@@ -18,6 +18,43 @@ FOLLOW = [
 
 EPISODES = [
     {
+        "id": "new-year-fireworks",
+        "date": "December 2026",
+        "topic": "Space station",
+        "title": "Hundreds of explosions, seen from space. Can you guess why?",
+        "lede": "On the last evening of 2025, NASA astronaut Chris Williams was practicing night photos from a window of the "
+                "space station when the city below began to twinkle: the New Year's fireworks over Baku, Azerbaijan. On "
+                "board, it was still December 31st.",
+        "img": "new-year-fireworks", "w": 1080, "h": 1350,
+        "alt": "Baku and its bay at night, seen from the International Space Station.",
+        "img_credit": "Baku from the space station, September 2023: NASA.",
+        "sources": [
+            ("Chris Williams' own account and film (X, January 2026)",
+             "https://x.com/Astro_ChrisW/status/2008965721544372494"),
+            ("NASA: the station's clocks run on Greenwich time",
+             "https://www.nasa.gov/blogs/spacestation/2020/12/31/crew-exploring-life-science-before-relaxing-on-new-years-day/"),
+            ("Azerbaijan Time: four hours ahead of UTC", "https://en.wikipedia.org/wiki/Azerbaijan_Time"),
+            ("NASA: the station circles the Earth about every 90 minutes",
+             "https://www.nasa.gov/missions/station/spot-the-station-frequently-asked-questions/"),
+            ("NASA: the station travels at about five miles per second",
+             "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"),
+        ],
+        "images": [
+            ("The fireworks over Baku, real clip, slowed to half speed (NASA/Chris Williams)",
+             "https://x.com/Astro_ChrisW/status/2008965721544372494"),
+            ("Earth at night, 30 December 2025 (photos: NASA/Chris Williams; time lapse: Riccardo Rossi, ISAA, "
+             "CC BY-NC-SA 4.0)", "https://www.youtube.com/watch?v=Mh2lXY5lhE4"),
+            ("Chris Williams on board, July 2026 (NASA)", "https://images.nasa.gov/details/iss074e0812226"),
+            ("Baku at night, September 2023 (NASA)", "https://images.nasa.gov/details/iss069e091732"),
+            ("The space station in 2011, in the opening (NASA)", "https://images.nasa.gov/details/s133e011262"),
+            ("Sunrise from the space station, in the opening (NASA)", "https://images.nasa.gov/details/iss072e030246"),
+            ("Earth maps of our drawn globe (Solar System Scope, CC BY 4.0)", "https://www.solarsystemscope.com/textures/"),
+        ],
+        "note": "\"Hundreds\" of explosions is our own estimate from the clip. The opening is our own composite. The globe with the date line is our simplified drawing, and the return "
+                "to December 31st is our own orbit calculation: about 35 minutes after Baku. The radio beeps are recreated. "
+                "Voice: AI version of the author's own voice. Music: Silent Hymns, Patrick Jordan Patrikios (YouTube Audio Library).",
+    },
+    {
         "id": "milky-way-core",
         "date": "December 2026",
         "topic": "Milky Way",
